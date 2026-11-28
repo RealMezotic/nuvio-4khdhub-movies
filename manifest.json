@@ -1,0 +1,27 @@
+{
+  "name": "Nuvio 4KHDHub Movies",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "zenda-4khdhub-movies",
+      "name": "CVN-4KHDHub Movies",
+      "description": "Movie-only 4KHDHub scraper ported from Zenda-Cross Vega provider",
+      "version": "1.0.0",
+      "author": "Community port based on Zenda-Cross/vega-providers",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/4khdhub-movies.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/4khdhub.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    }
+  ]
+}
